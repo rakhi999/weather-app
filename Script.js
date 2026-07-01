@@ -9,14 +9,14 @@ console.log("1. JS Loaded");
 async function checkWeather(city){
     console.log("2. API call for:", city);
     try {
-        const response = await fetch(apiUrl + city + '&aqi=no');
+        const response = await fetch(API_URL + city + '&aqi=no');
         const data = await response.json();
         console.log(data);
         document.querySelector(".city").innerHTML = data.location.name;
         document.querySelector(".temp").innerHTML = Math.round(data.current.temp_c) + "°c";
         document.querySelector(".humidity").innerHTML = data.current.humidity + "%";
         document.querySelector(".wind").innerHTML = data.current.wind_kph + " km/h";
-          // Weather icon change karne ke liye
+          
         if(data.current.condition.text.includes("Cloud")){
             weatherIcon.src = "images/clouds.png";
         } else if(data.current.condition.text.includes("Clear")){
