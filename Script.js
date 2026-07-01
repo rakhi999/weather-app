@@ -1,5 +1,5 @@
      const API_KEY = "e770fedbdae849dd83172759261106";
-const API_URL = `https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=`;
+const API_URL = `https://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=`;
 
 const searchBox = document.querySelector(".search input");
 const searchBtn = document.querySelector(".search button");
